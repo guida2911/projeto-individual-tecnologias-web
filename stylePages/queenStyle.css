@@ -1,0 +1,678 @@
+@font-face {
+    font-family: Montserrat Thin;
+    src: url(/Fonts/Montserrat/static/Montserrat-Thin.ttf);
+}
+
+@media screen and (min-width: 769px) and (max-width: 2560px) {
+  body {
+    background-color:#000710;
+    margin: 0px;
+    font-family: Montserrat Thin;
+    color: white;
+}
+
+.position {
+    position: absolute;
+    top: 85%;
+    left: 30%;
+}
+
+.navbar {
+    background-color: #615642;
+    height: 75px;  
+    width: 600px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    border-radius: 50px;
+}
+
+.grid-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+}
+
+h1 {
+    position: absolute;
+    font-size: 160px;
+    font-weight: 100;
+    margin-top: 20px;
+    margin-left: 20px;
+    animation: hologramFilter 3s infinite;
+    animation-delay: 0ms;
+}
+
+#queenText {
+    position: absolute;
+    top: 35%;
+    left: 2%;
+    font-size: 20px;
+    word-spacing: 10px;
+    font-weight: 100;
+}
+
+
+#image {
+    position: absolute;
+    height: 700px;
+    display: flex;
+    justify-content: right;
+    right: 0px;
+    bottom: 0px;
+    filter: blur(35px);
+}
+
+#image2 {
+    position: absolute;
+    height: 700px;
+    display: flex;
+    justify-content: right;
+    right: 0px;
+    bottom: 0px;
+}
+
+#senatorIcon {
+    position: absolute;
+    top: 10%;
+    left: 6%;
+    height: 50px;
+}
+
+#senatorIcon:hover {
+   position: absolute;
+   top: 8%;
+   left: 5%;
+   height: 65px;
+}
+
+#senatorTitle{
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 6%;
+    font-size: 15px;
+}
+
+#queenIcon {
+    position: absolute;
+    top: 8%;
+    left: 25%;
+    height: 65px;
+}
+
+#jediIcon {
+    position: absolute;
+    bottom: 0%;
+    left: 44%;
+    height: 80px;
+}
+
+#jediIcon:hover {
+    position: absolute;
+    bottom: 6%;
+    left: 45%;
+    height: 65px;
+}
+
+#nabooIcon {
+    position: absolute;
+    top: 10%;
+    left: 66%;
+    height: 50px;
+}
+
+#nabooIcon:hover {
+    position: absolute;
+    top: 8%;
+    left: 65%;
+    height: 65px;
+}
+
+#nabooTitle{
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 66%;
+    font-size: 15px;
+}
+
+#contactIcon {
+    position: absolute;
+    top: 10%;
+    left: 84%;
+    height: 40px;
+}
+
+#contactIcon:hover {
+    position: absolute;
+    top: 13%;
+    left: 82%;
+    height: 55px;
+}
+
+#contactTitle{
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 84%;
+    font-size: 15px;
+}
+
+@keyframes hologramFilter {
+   0% { 
+    -webkit-transform: skewX(0deg); 
+    font-family: Montserrat Thin;
+    text-shadow: none;
+    opacity: 0.9;
+    } 
+
+    20% { 
+    -webkit-transform: skewX(0deg); 
+    font-family: Montserrat Thin;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+
+    40% { 
+    -webkit-transform: skewX(0deg); 
+    font-family: Montserrat Thin;
+    text-shadow: none;
+    opacity: 0.9;
+    }
+
+    60% {
+    -webkit-transform: skewX(0deg); 
+    font-family: Montserrat Thin;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+
+    80% { 
+    -webkit-transform: skewX(25deg); 
+    font-family: Montserrat Thin;
+    text-shadow: none;
+    opacity: 0.9;
+    }
+   
+
+    90% { 
+    -webkit-transform: skewX(50deg); 
+    font-family: Aurebesh;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+
+    92% { 
+    -webkit-transform: skewX(24deg); 
+    font-family: Aurebesh;
+    text-shadow: none;
+    opacity: 0.9;
+    }
+
+    95% { 
+    -webkit-transform: skewX(5deg); 
+    font-family: Aurebesh;
+    text-shadow: none;
+    opacity: 0.9;
+    }
+
+    97% { 
+    -webkit-transform: skewX(75deg); 
+    font-family: Aurebesh;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+
+    100% { 
+    -webkit-transform: skewX(0deg); 
+    font-family: Aurebesh;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+}
+}
+
+@media screen and (min-width: 426px) and (max-width: 769px) {
+  body {
+    background-color:#000710;
+    margin: 0px;
+    font-family: Montserrat Thin;
+    color: white;
+}
+
+.position {
+      position: absolute;
+      top: 1990px;
+      left: 215px;
+    }
+
+    .navbar {
+      background-color: #615642;
+      height: 600px;  
+      width: 350px;
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+      gap: 50px;
+      border-radius: 50px;
+    }
+
+.grid-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+}
+
+h1 {
+    position: absolute;
+    font-size: 120px;
+    font-weight: 100;
+    margin-top: 20px;
+    margin-left: 20px;
+    animation: hologramFilter 3s infinite;
+    animation-delay: 0ms;
+}
+
+#queenText {
+    position: absolute;
+    top: 30%;
+    left: 2%;
+    font-size: 40px;
+    word-spacing: 10px;
+    font-weight: 100;
+}
+
+
+#image {
+    position: absolute;
+    height: 700px;
+    display: flex;
+    justify-content: right;
+    top: 1300px;
+    left: 80px;
+    filter: blur(35px);
+}
+
+#image2 {
+    position: absolute;
+    height: 700px;
+    display: flex;
+    justify-content: right;
+    top: 1300px;
+    left: 80px;
+}
+
+
+#senatorIcon {
+      position: absolute;
+      top: 2%;
+      left: 37%;
+      height: 75px;
+    }
+
+#senatorTitle{
+      color: white;
+      position: absolute;
+      top: 10%;
+      left: 33%;
+      font-size: 30px;
+    }
+
+#queenIcon {
+    visibility: hidden;
+}
+
+#jediIcon {
+    position: absolute;
+    top: 28%;
+    left: 36%;
+    height: 100px;
+}
+
+#nabooIcon {
+      position: absolute;
+      top: 55%;
+      left: 40%;
+      height: 75px;
+    }
+
+    #nabooTitle{
+      color: white;
+      position: absolute;
+      top: 63%;
+      left: 36%;
+      font-size: 30px;
+    }
+
+    #contactIcon {
+      position: absolute;
+      top: 82%;
+      left: 37%;
+      height: 65px;
+    }
+
+    #contactTitle{
+      color: white;
+      position: absolute;
+      top: 88%;
+      left: 34%;
+      font-size: 30px;
+    }
+
+@keyframes hologramFilter {
+   0% { 
+    -webkit-transform: skewX(0deg); 
+    font-family: Montserrat Thin;
+    text-shadow: none;
+    opacity: 0.9;
+    } 
+
+    20% { 
+    -webkit-transform: skewX(0deg); 
+    font-family: Montserrat Thin;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+
+    40% { 
+    -webkit-transform: skewX(0deg); 
+    font-family: Montserrat Thin;
+    text-shadow: none;
+    opacity: 0.9;
+    }
+
+    60% {
+    -webkit-transform: skewX(0deg); 
+    font-family: Montserrat Thin;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+
+    80% { 
+    -webkit-transform: skewX(25deg); 
+    font-family: Montserrat Thin;
+    text-shadow: none;
+    opacity: 0.9;
+    }
+   
+
+    90% { 
+    -webkit-transform: skewX(50deg); 
+    font-family: Aurebesh;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+
+    92% { 
+    -webkit-transform: skewX(24deg); 
+    font-family: Aurebesh;
+    text-shadow: none;
+    opacity: 0.9;
+    }
+
+    95% { 
+    -webkit-transform: skewX(5deg); 
+    font-family: Aurebesh;
+    text-shadow: none;
+    opacity: 0.9;
+    }
+
+    97% { 
+    -webkit-transform: skewX(75deg); 
+    font-family: Aurebesh;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+
+    100% { 
+    -webkit-transform: skewX(0deg); 
+    font-family: Aurebesh;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+}
+}
+
+@media screen and (min-width: 0px) and (max-width: 426px) {
+  body {
+    background-color:#000710;
+    margin: 0px;
+    font-family: Montserrat Thin;
+    color: white;
+}
+
+.position {
+      position: absolute;
+      top: 2840px;
+      left: 150px;
+    }
+
+    .navbar {
+      background-color: #615642;
+      height: 600px;  
+      width: 350px;
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+      gap: 50px;
+      border-radius: 50px;
+    }
+
+.grid-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+}
+
+h1 {
+    position: absolute;
+    font-size: 100px;
+    font-weight: 100;
+    margin-top: 20px;
+    margin-left: 20px;
+    animation: hologramFilter 3s infinite;
+    animation-delay: 0ms;
+}
+
+#queenText {
+    position: absolute;
+    top: 30%;
+    left: 10%;
+    font-size: 40px;
+    word-spacing: 10px;
+    font-weight: 100;
+}
+
+
+#image {
+    position: absolute;
+    height: 700px;
+    display: flex;
+    justify-content: right;
+    top: 2150px;
+    left: 20px;
+    filter: blur(35px);
+}
+
+#image2 {
+    position: absolute;
+    height: 700px;
+    display: flex;
+    justify-content: right;
+    top: 2150px;
+    left: 20px;
+}
+
+
+#senatorIcon {
+      position: absolute;
+      top: 2%;
+      left: 37%;
+      height: 75px;
+    }
+
+#senatorTitle{
+      color: white;
+      position: absolute;
+      top: 10%;
+      left: 33%;
+      font-size: 30px;
+    }
+
+#queenIcon {
+    visibility: hidden;
+}
+
+#jediIcon {
+    position: absolute;
+    top: 28%;
+    left: 36%;
+    height: 100px;
+}
+
+#nabooIcon {
+      position: absolute;
+      top: 55%;
+      left: 40%;
+      height: 75px;
+    }
+
+    #nabooTitle{
+      color: white;
+      position: absolute;
+      top: 63%;
+      left: 36%;
+      font-size: 30px;
+    }
+
+    #contactIcon {
+      position: absolute;
+      top: 82%;
+      left: 37%;
+      height: 65px;
+    }
+
+    #contactTitle{
+      color: white;
+      position: absolute;
+      top: 88%;
+      left: 34%;
+      font-size: 30px;
+    }
+
+@keyframes hologramFilter {
+   0% { 
+    -webkit-transform: skewX(0deg); 
+    font-family: Montserrat Thin;
+    text-shadow: none;
+    opacity: 0.9;
+    } 
+
+    20% { 
+    -webkit-transform: skewX(0deg); 
+    font-family: Montserrat Thin;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+
+    40% { 
+    -webkit-transform: skewX(0deg); 
+    font-family: Montserrat Thin;
+    text-shadow: none;
+    opacity: 0.9;
+    }
+
+    60% {
+    -webkit-transform: skewX(0deg); 
+    font-family: Montserrat Thin;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+
+    80% { 
+    -webkit-transform: skewX(25deg); 
+    font-family: Montserrat Thin;
+    text-shadow: none;
+    opacity: 0.9;
+    }
+   
+
+    90% { 
+    -webkit-transform: skewX(50deg); 
+    font-family: Aurebesh;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+
+    92% { 
+    -webkit-transform: skewX(24deg); 
+    font-family: Aurebesh;
+    text-shadow: none;
+    opacity: 0.9;
+    }
+
+    95% { 
+    -webkit-transform: skewX(5deg); 
+    font-family: Aurebesh;
+    text-shadow: none;
+    opacity: 0.9;
+    }
+
+    97% { 
+    -webkit-transform: skewX(75deg); 
+    font-family: Aurebesh;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+
+    100% { 
+    -webkit-transform: skewX(0deg); 
+    font-family: Aurebesh;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+}
+}
+
+
+
+
+
+
+
+

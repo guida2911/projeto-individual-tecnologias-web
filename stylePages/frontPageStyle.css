@@ -1,0 +1,486 @@
+@font-face {
+    font-family: EmpireFont;
+    src: url(/Fonts/g-game-tc-font/GameTc-51MLx.otf);
+}
+
+@font-face {
+    font-family: Aurebesh;
+    src: url(/Fonts/aurebesh-font/AurebeshCondensed-8y2B.ttf);
+}
+
+@media screen and (min-width: 769px) and (max-width: 2560px) {
+
+  body {
+    background-color: #000710;
+    margin: 0px;
+    text-align: center;
+    font-family: EmpireFont;
+  }
+
+  .container {
+    height: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .frontPage {
+    background-color: #000710;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 1000px;
+    height: 500px;
+    padding: 15px;
+    border-width: 2;
+    border-style: solid;
+    border-color: #0ff;
+  }
+
+  #frontLogo {
+    height: 100px;
+    display: block;
+    margin: 0 auto;
+  }
+
+  #frontText {
+    font-size: 40px;
+    text-align: center;
+    color: #0ff;
+    text-decoration: none;
+    animation: hologramFilter 3s infinite;
+    animation-delay: 0ms;
+  }
+
+  a, a:link, a:visited {
+    background-color: #000710;
+    color: #0ff;
+    text-decoration: none;
+    height: 60px;
+    width: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    border-width: 2;
+    border-style: solid;
+    border-color: #0ff;
+  }
+
+  a:hover {
+    background-color: #000710;
+    color: #0ff;
+    text-decoration: none;
+    height: 80px;
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    border-width: 2;
+    border-style: solid;
+    border-color: #0ff;
+  }
+
+  @keyframes hologramFilter {
+    0% { 
+    -webkit-transform: skewX(0deg); 
+    font-family: EmpireFont;
+    text-shadow: none;
+    opacity: 0.9;
+    } 
+
+    20% { 
+    -webkit-transform: skewX(0deg); 
+    font-family: EmpireFont;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+
+    40% { 
+    -webkit-transform: skewX(0deg); 
+    font-family: EmpireFont;
+    text-shadow: none;
+    opacity: 0.9;
+    }
+
+    60% {
+    -webkit-transform: skewX(0deg); 
+    font-family: EmpireFont;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+
+    80% { 
+    -webkit-transform: skewX(25deg); 
+    font-family: EmpireFont;
+    text-shadow: none;
+    opacity: 0.9;
+    }
+   
+
+    90% { 
+    -webkit-transform: skewX(50deg); 
+    font-family: Aurebesh;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+
+    92% { 
+    -webkit-transform: skewX(24deg); 
+    font-family: Aurebesh;
+    text-shadow: none;
+    opacity: 0.9;
+    }
+
+    95% { 
+    -webkit-transform: skewX(5deg); 
+    font-family: Aurebesh;
+    text-shadow: none;
+    opacity: 0.9;
+    }
+
+    97% { 
+    -webkit-transform: skewX(55deg); 
+    font-family: Aurebesh;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+
+    100% { 
+    -webkit-transform: skewX(0deg); 
+    font-family: Aurebesh;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+  }
+}
+
+@media screen and (min-width: 426px) and (max-width: 769px) {
+
+  body {
+    background-color: #000710;
+    margin: 0px;
+    text-align: center;
+    font-family: EmpireFont;
+  }
+
+  .container {
+    height: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .frontPage {
+    background-color: #000710;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 600px;
+    height: 300px;
+    padding: 15px;
+    border-width: 2;
+    border-style: solid;
+    border-color: #0ff;
+  }
+
+  #frontLogo {
+    height: 60px;
+    display: block;
+    margin: 0 auto;
+  }
+
+  #frontText {
+    font-size: 25px;
+    text-align: center;
+    color: #0ff;
+    text-decoration: none;
+    animation: hologramFilter 3s infinite;
+    animation-delay: 0ms;
+  }
+
+  a, a:link, a:visited {
+    background-color: #000710;
+    color: #0ff;
+    text-decoration: none;
+    height: 60px;
+    width: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    border-width: 2;
+    border-style: solid;
+    border-color: #0ff;
+  }
+
+  a:hover {
+    background-color: #000710;
+    color: #0ff;
+    text-decoration: none;
+    height: 80px;
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    border-width: 2;
+    border-style: solid;
+    border-color: #0ff;
+  }
+
+  @keyframes hologramFilter {
+    0% { 
+    -webkit-transform: skewX(0deg); 
+    font-family: EmpireFont;
+    text-shadow: none;
+    opacity: 0.9;
+    } 
+
+    20% { 
+    -webkit-transform: skewX(0deg); 
+    font-family: EmpireFont;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+
+    40% { 
+    -webkit-transform: skewX(0deg); 
+    font-family: EmpireFont;
+    text-shadow: none;
+    opacity: 0.9;
+    }
+
+    60% {
+    -webkit-transform: skewX(0deg); 
+    font-family: EmpireFont;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+
+    80% { 
+    -webkit-transform: skewX(25deg); 
+    font-family: EmpireFont;
+    text-shadow: none;
+    opacity: 0.9;
+    }
+   
+
+    90% { 
+    -webkit-transform: skewX(50deg); 
+    font-family: Aurebesh;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+
+    92% { 
+    -webkit-transform: skewX(24deg); 
+    font-family: Aurebesh;
+    text-shadow: none;
+    opacity: 0.9;
+    }
+
+    95% { 
+    -webkit-transform: skewX(5deg); 
+    font-family: Aurebesh;
+    text-shadow: none;
+    opacity: 0.9;
+    }
+
+    97% { 
+    -webkit-transform: skewX(55deg); 
+    font-family: Aurebesh;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+
+    100% { 
+    -webkit-transform: skewX(0deg); 
+    font-family: Aurebesh;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+  }
+}
+
+@media screen and (min-width: 0px) and (max-width: 426px) {
+
+  body {
+    background-color: #000710;
+    margin: 0px;
+    text-align: center;
+    font-family: EmpireFont;
+  }
+
+  .container {
+    height: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .frontPage {
+    background-color: #000710;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 200px;
+    padding: 15px;
+    border-width: 2;
+    border-style: solid;
+    border-color: #0ff;
+  }
+
+  #frontLogo {
+    height: 50px;
+    display: block;
+    margin: 0 auto;
+  }
+
+  #frontText {
+    font-size: 15px;
+    text-align: center;
+    color: #0ff;
+    text-decoration: none;
+    animation: hologramFilter 3s infinite;
+    animation-delay: 0ms;
+  }
+
+  a, a:link, a:visited {
+    background-color: #000710;
+    color: #0ff;
+    text-decoration: none;
+    height: 30px;
+    width: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    border-width: 2;
+    border-style: solid;
+    border-color: #0ff;
+  }
+
+  a:hover {
+    background-color: #000710;
+    color: #0ff;
+    text-decoration: none;
+    height: 80px;
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    border-width: 2;
+    border-style: solid;
+    border-color: #0ff;
+  }
+
+  @keyframes hologramFilter {
+    0% { 
+    -webkit-transform: skewX(0deg); 
+    font-family: EmpireFont;
+    text-shadow: none;
+    opacity: 0.9;
+    } 
+
+    20% { 
+    -webkit-transform: skewX(0deg); 
+    font-family: EmpireFont;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+
+    40% { 
+    -webkit-transform: skewX(0deg); 
+    font-family: EmpireFont;
+    text-shadow: none;
+    opacity: 0.9;
+    }
+
+    60% {
+    -webkit-transform: skewX(0deg); 
+    font-family: EmpireFont;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+
+    80% { 
+    -webkit-transform: skewX(25deg); 
+    font-family: EmpireFont;
+    text-shadow: none;
+    opacity: 0.9;
+    }
+   
+
+    90% { 
+    -webkit-transform: skewX(50deg); 
+    font-family: Aurebesh;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+
+    92% { 
+    -webkit-transform: skewX(24deg); 
+    font-family: Aurebesh;
+    text-shadow: none;
+    opacity: 0.9;
+    }
+
+    95% { 
+    -webkit-transform: skewX(5deg); 
+    font-family: Aurebesh;
+    text-shadow: none;
+    opacity: 0.9;
+    }
+
+    97% { 
+    -webkit-transform: skewX(55deg); 
+    font-family: Aurebesh;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+
+    100% { 
+    -webkit-transform: skewX(0deg); 
+    font-family: Aurebesh;
+    text-shadow:
+      0 0 20px rgb(255, 255, 255),
+      0 0 80px rgb(255, 255, 255);
+    opacity: 1;
+    }
+  }
+}
